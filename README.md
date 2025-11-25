@@ -32,12 +32,6 @@
 ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white)
 
-### 🌳 [Genealog](https://github.com/ikigami0513/Genealog)
-> A clean and modern genealogy visualizer built to explore family trees intuitively and efficiently.
-
-**Tech Stack:** ![Python](https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-
 ---
 
 ## 🚀 Tech Stack Overview

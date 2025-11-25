@@ -14,18 +14,18 @@
 ### Current Goals
 - Improve my Rust game engine architecture  
 - Learn ECS deeper (Hecs)  
-- Release a stable version of [Fantasy Craft](https://github.com/ikigami0513/fantasy_craft) and [Foxvoid](https://github.com/ikigami0513/foxvoid)
+- Release a stable version of [Fantasy Craft](https://github.com/foxvoid-studio/fantasy_craft) and [Foxvoid](https://github.com/foxvoid-studio/foxvoid)
 
 ---
 
 ## 🌟 Featured Projects
 
-### ⚔️ [Fantasy Craft](https://github.com/ikigami0513/fantasy_craft)
+### ⚔️ [Fantasy Craft](https://github.com/foxvoid-studio/fantasy_craft)
 > A game engine written in Rust with [Macroquad](https://github.com/not-fl3/macroquad), focused on modularity, ECS architecture, and fast iteration.
 
 **Tech Stack:** ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
 
-### 🌐 [Foxvoid](https://github.com/ikigami0513/foxvoid)
+### 🌐 [Foxvoid](https://github.com/foxvoid-studio/foxvoid)
 > The official ecosystem platform for the Fantasy Craft engine. A robust backend built with Django featuring a modern admin UI (Unfold), full internationalization, and cloud services for distributing WASM games.
 
 **Tech Stack:** ![Python](https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=white)

@@ -1,64 +1,43 @@
-<h1 align="center">Hi 👋, I'm Ethan Rucar</h1>
-<h3 align="center">A passionate software developer from France</h3>
+# Ethan Rucar
 
-### About Me
-⭐ Software developer focused on Rust, game engines, and performant tooling.  
-🎮 Building small engines to understand low-level rendering.  
-🧩 Passionate about clean architectures and experimentation.
+**Software & Backend Developer**
 
-- 🌱 I’m currently learning **Macroquad, Hecs and Rust**
-- 👨‍💻 All of my projects are available at [https://ethan-rucar.com/](https://ethan-rucar.com/)
-- 💬 Ask me about **Rust and Python**
-- 📫 How to reach me **ethan.rucar@gmail.com**
+I am a software developer based in France, focused on systems architecture, backend engineering, and low-level development. My work revolves around building robust client-server architectures, custom software engines, and scalable web/mobile applications. I specialize in bridging high-level logic with low-level performance constraints, handling network synchronization, and managing custom infrastructures.
 
-### Current Goals
-- Improve my Rust game engine architecture  
-- Learn ECS deeper (Hecs)  
-- Release a stable version of [Fantasy Craft](https://github.com/foxvoid-studio/fantasy_craft) and [Foxvoid](https://github.com/foxvoid-studio/foxvoid)
+## Technical Stack
+
+*   **Languages:** C#, C++, Python, Rust, JavaScript/TypeScript
+*   **Frameworks & Libraries:** .NET 9.0, Django (REST Framework), Veldrid, LiteNetLib, Flutter
+*   **Infrastructure & Tools:** Linux (Fedora), Proxmox VE, PostgreSQL, WebAssembly (Emscripten), Git
 
 ---
 
-## 🌟 Featured Projects
+## Featured Projects
 
-### ⚔️ [Fantasy Craft](https://github.com/foxvoid-studio/fantasy_craft)
-> A game engine written in Rust with [Macroquad](https://github.com/not-fl3/macroquad), focused on modularity, ECS architecture, and fast iteration.
+### Project Elyria
+**Custom 3D Multiplayer RPG Architecture**
+*   **Tech:** C# (.NET 9.0), Veldrid, LiteNetLib, JoltPhysics
+*   **Description:** A 3D low-poly RPG built from scratch to maintain total control over performance and networking. The core architectural achievement is a fully custom authoritative client-server network model. It features client-side prediction and seamless interoperability between managed C# code and native C++ physics callbacks (JoltPhysics).
 
-**Tech Stack:** ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
+### Foxvoid Engine
+**Cross-Platform Scriptable Game Engine**
+*   **Tech:** C++, Raylib, Python (Pybind11), WebAssembly
+*   **Description:** A lightweight game engine designed to allow gameplay logic scripting in Python while maintaining native performance. It features a C++/Python execution bridge using Pybind11 and is fully optimized for cross-compilation to run natively in web browsers via WebAssembly.
 
-### 🌐 [Foxvoid](https://github.com/foxvoid-studio/foxvoid)
-> The official ecosystem platform for the Fantasy Craft engine. A robust backend built with Django featuring a modern admin UI (Unfold), full internationalization, and cloud services for distributing WASM games.
-
-**Tech Stack:** ![Python](https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white)
-
----
-
-## 🚀 Tech Stack Overview
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,cpp,cs,py,ts,js,django,flask,tailwind,html,css,unity,postgres,mysql,redis,sqlite,git,nginx,linux&theme=dark" />
-  </a>
-</p>
+### KookIt
+**Anti-Waste Mobile Application**
+*   **Tech:** Flutter, Django, PostgreSQL
+*   **Description:** A B2C mobile application designed to help users track food expiration dates and reduce waste. The project showcases industry-standard full-stack development, featuring a robust REST API, asynchronous background task management for expiration calculations, and a responsive cross-platform frontend.
 
 ---
 
-## 📊 GitHub Stats
+## Connect
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ikigami0513&show_icons=true&theme=radical" height="165" alt="ikigami0513's Github Stats" />
+*   **Portfolio:** [ethan-rucar.com](https://ethan-rucar.com/)
+*   **Email:** ethan.rucar@gmail.com
+*   **LinkedIn:** [linkedin.com/in/ethan-rucar](https://linkedin.com/in/ethan-rucar)
+
+<br>
+<div align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=ikigami0513&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff" height="150" alt="GitHub Stats" />
 </div>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ikigami0513&show_icons=true&locale=en&layout=compact&theme=radical&v=1" alt="ikigami0513's Top Languages" />
-</p>
-
----
-
-### Connect with me
-<p align="left">
-<a href="https://linkedin.com/in/ethan-rucar" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-</a>
-</p>

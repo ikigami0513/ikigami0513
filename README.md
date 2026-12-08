@@ -1,41 +1,71 @@
 # Ethan Rucar
 
-**Software & Backend Developer**
+**Software Developer - Backend, Systems and 3D CAD Extensions**
 
-I am a software developer based in France, focused on systems architecture, backend engineering, and low-level development. My work revolves around building robust client-server architectures, custom software engines, and scalable web/mobile applications. I specialize in bridging high-level logic with low-level performance constraints, handling network synchronization, and managing custom infrastructures.
+Software developer based in France, focused on backend engineering, systems architecture, and bridging high-level web applications with low-level performance constraints. I enjoy building maintainable software from first principles, self-hosting my own infrastructure, and designing clean architectures across both web and real-time 3D environments.
+
+---
+
+## Currently
+
+- **Software Developer at Hoyez SAS** — Developing custom 3D space-planning and configuration extensions for **Configura CET Designer** using **CM (Configura Magic)**, and contributing to internal web architecture and tooling in **Python / Django**.
+- Building **Folio** (self-hosted household finance ledger) and **Life Valley** (3D browser-based game powered by Rust/WebAssembly).
+
+---
 
 ## Technical Stack
 
-*   **Languages:** C#, C++, Python, Rust, JavaScript/TypeScript
-*   **Frameworks & Libraries:** .NET 9.0, Django (REST Framework), Veldrid, LiteNetLib, Flutter
-*   **Infrastructure & Tools:** Linux (Fedora), Proxmox VE, PostgreSQL, WebAssembly (Emscripten), Git
+- **Languages:** Python, Rust, TypeScript, CM (Configura Magic), C#, C++
+- **Backend & Web:** Django, Django Ninja, Django Unfold, SolidJS, Tailwind CSS, Poetry
+- **3D, Graphics & Engines:** Bevy, Avian3D, WebAssembly (WASM), Configura CET Designer
+- **Infrastructure & Tools:** Linux (Fedora), Docker, Proxmox VE, PostgreSQL, SQLite (WAL), Tailscale, Git
 
 ---
 
 ## Featured Projects
 
-### Project Elyria
-**Custom 3D Multiplayer RPG Architecture**
-*   **Tech:** C# (.NET 9.0), Veldrid, LiteNetLib, JoltPhysics
-*   **Description:** A 3D low-poly RPG built from scratch to maintain total control over performance and networking. The core architectural achievement is a fully custom authoritative client-server network model. It features client-side prediction and seamless interoperability between managed C# code and native C++ physics callbacks (JoltPhysics).
+<!--
+  FEATURED PROJECT TEMPLATE (Copy & paste to add a new flagship project)
 
-### Foxvoid Engine
-**Cross-Platform Scriptable Game Engine**
-*   **Tech:** C++, Raylib, Python (Pybind11), WebAssembly
-*   **Description:** A lightweight game engine designed to allow gameplay logic scripting in Python while maintaining native performance. It features a C++/Python execution bridge using Pybind11 and is fully optimized for cross-compilation to run natively in web browsers via WebAssembly.
+  ### Project Name `Public | Private`
+  **Short Tagline**
+  - **Tech:** Stack, Tools, Frameworks
+  - **Focus:** Key architectural highlights and problem solved.
+  - **Links:** [Repository](https://github.com/ikigami0513/repo) · [Live / Showcase](https://ethan-rucar.com/)
+-->
 
-### KookIt
-**Anti-Waste Mobile Application**
-*   **Tech:** Flutter, Django, PostgreSQL
-*   **Description:** A B2C mobile application designed to help users track food expiration dates and reduce waste. The project showcases industry-standard full-stack development, featuring a robust REST API, asynchronous background task management for expiration calculations, and a responsive cross-platform frontend.
+### Folio `Coming Soon · Public`
+<!-- Replace the heading above with: ### [Folio](https://github.com/ikigami0513/folio) `Public` once the repository is live -->
+**Self-Hosted Household Finance & Ledger Application**
+- **Tech:** Python, Django, Django Unfold, SQLite (WAL mode), Poetry, Docker
+- **Overview:** A containerized personal and household finance manager designed for self-hosting. Built around strict accounting integrity with an immutable transaction ledger, real-time balance computation via SQL window functions, prorated shared-expense splitting, and bank receipt/document attachment tracking.
+- **Status:** Public repository release in preparation.
+
+### Life Valley `Private · In Development`
+**3D Browser-Based Survival, Automation & Turn-Based RPG**
+- **Tech:** Rust, Bevy, Avian3D, WebAssembly, SolidJS, Tailwind CSS, Python, Django
+- **Overview:** A cozy 3D web-native game combining resource automation, exploration, and turn-based RPG mechanics. Architected as a hybrid stack pairing a Rust/Bevy + Avian3D engine compiled to WebAssembly with a reactive SolidJS UI overlay and a Python/Django backend—delivering a zero-install 3D experience directly in the browser.
+- **Access:** Source code is private. Architecture notes and progress updates will be shared on [ethan-rucar.com](https://ethan-rucar.com/).
+
+---
+
+## Project Index & Archive
+
+<!-- Add one row per new project, library, or archived R&D experiment -->
+
+| Project | Domain | Core Stack | Visibility |
+| :--- | :--- | :--- | :--- |
+| **Folio** | Self-Hosted Finance Ledger | Python, Django, Django Unfold, SQLite (WAL), Docker | Public Soon |
+| **Life Valley** | 3D WebAssembly RPG & Automation | Rust, Bevy, Avian3D, SolidJS, Django | Private |
+<!-- | **New Project** | Short description | Tech stack | [Repo](https://github.com/ikigami0513/repo) | -->
 
 ---
 
 ## Connect
 
-*   **Portfolio:** [ethan-rucar.com](https://ethan-rucar.com/)
-*   **Email:** ethan.rucar@gmail.com
-*   **LinkedIn:** [linkedin.com/in/ethan-rucar](https://linkedin.com/in/ethan-rucar)
+- **Portfolio:** [ethan-rucar.com](https://ethan-rucar.com/)
+- **Email:** ethan.rucar@gmail.com
+- **LinkedIn:** [linkedin.com/in/ethan-rucar](https://linkedin.com/in/ethan-rucar)
 
 <br>
 <div align="left">

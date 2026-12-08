@@ -57,6 +57,7 @@ Software developer based in France, focused on backend engineering, systems arch
 | :--- | :--- | :--- | :--- |
 | **Folio** | Self-Hosted Finance Ledger | Python, Django, Django Unfold, SQLite (WAL), Docker | Public Soon |
 | **Life Valley** | 3D WebAssembly RPG & Automation | Rust, Bevy, Avian3D, SolidJS, Django | Private |
+| **Portfolio** | My Self-Hosted portfolio | Django, Javascript | [DevlogPortfolio](https://github.com/ikigami0513/DevlogPortfolio) |
 <!-- | **New Project** | Short description | Tech stack | [Repo](https://github.com/ikigami0513/repo) | -->
 
 ---
@@ -66,8 +67,3 @@ Software developer based in France, focused on backend engineering, systems arch
 - **Portfolio:** [ethan-rucar.com](https://ethan-rucar.com/)
 - **Email:** ethan.rucar@gmail.com
 - **LinkedIn:** [linkedin.com/in/ethan-rucar](https://linkedin.com/in/ethan-rucar)
-
-<br>
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ikigami0513&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff" height="150" alt="GitHub Stats" />
-</div>

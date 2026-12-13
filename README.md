@@ -34,8 +34,7 @@ Software developer based in France, focused on backend engineering, systems arch
   - **Links:** [Repository](https://github.com/ikigami0513/repo) · [Live / Showcase](https://ethan-rucar.com/)
 -->
 
-### Folio `Coming Soon · Public`
-<!-- Replace the heading above with: ### [Folio](https://github.com/ikigami0513/folio) `Public` once the repository is live -->
+### [Folio](https://github.com/ikigami0513/Folio) `Public`
 **Self-Hosted Household Finance & Ledger Application**
 - **Tech:** Python, Django, Django Unfold, SQLite (WAL mode), Poetry, Docker
 - **Overview:** A containerized personal and household finance manager designed for self-hosting. Built around strict accounting integrity with an immutable transaction ledger, real-time balance computation via SQL window functions, prorated shared-expense splitting, and bank receipt/document attachment tracking.
